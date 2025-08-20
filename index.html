@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Catálogo — Coco Baleadas CA5</title>
+<style>
+  :root{--brand:#6c23ff;--dark:#0e0a16;--light:#ffffff;}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;background:var(--dark);color:var(--light)}
+  header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:rgba(14,10,22,.6);backdrop-filter:blur(6px)}
+  .brand{font-weight:800;letter-spacing:.3px}
+  .actions a{display:inline-block;margin-left:8px;padding:.5rem .8rem;border-radius:12px;text-decoration:none;background:var(--brand);color:#fff;font-weight:700}
+  .qr-fab{position:fixed;right:12px;bottom:12px;background:#fff;border-radius:14px;padding:8px;box-shadow:0 10px 30px rgba(0,0,0,.35);z-index:60;text-align:center;color:#111}
+  .qr-fab img{width:120px;height:120px;display:block}
+  .qr-fab small{display:block;margin-top:4px;font-weight:700}
+  main{padding:6px 0 50px}
+  .panel{position:relative;width:100%;height:min(90vh,900px);margin:10px 0;overflow:hidden}
+  .panel .bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:blur(22px) brightness(.7)}
+  .panel .fit{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);max-width:95vw;max-height:95%;width:auto;height:auto;border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+  .panel .legend{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.55);padding:6px 10px;border-radius:10px;font-weight:800}
+  footer{text-align:center;padding:20px 10px;opacity:.85}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Coco Baleadas CA5 — Catálogo</div>
+  <div class="actions">
+    <a href="https://wa.me/50433396444" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://www.google.com/maps/place/Coco+Baleadas+•+CA-5+Comayagua/@14.4244078,-87.6356466,796m/data=!3m2!1e3!4b1!4m6!3m5!1s0x8f65858668a2b255:0x7676438f22bb225b!8m2!3d14.4244026!4d-87.6330717!16s%2Fg%2F11pcwpf31z" target="_blank" rel="noopener">Ubicación</a>
+  </div>
+</header>
+
+<main>
+  
+    <section class="panel">
+      <div class="bg" style="background-image:url('assets/coquito_portada.jpg')"></div>
+      <img class="fit" src="assets/coquito_portada.jpg" alt="Portada" />
+      <div class="legend">Portada</div>
+    </section>
+    
+    <section class="panel">
+      <div class="bg" style="background-image:url('assets/baleadas_gorditas_xxl.png')"></div>
+      <img class="fit" src="assets/baleadas_gorditas_xxl.png" alt="Baleadas Gorditas & XXL" />
+      <div class="legend">Baleadas Gorditas & XXL</div>
+    </section>
+    
+    <section class="panel">
+      <div class="bg" style="background-image:url('assets/burritas.jpg')"></div>
+      <img class="fit" src="assets/burritas.jpg" alt="Burritas" />
+      <div class="legend">Burritas</div>
+    </section>
+    
+    <section class="panel">
+      <div class="bg" style="background-image:url('assets/desayunos.jpg')"></div>
+      <img class="fit" src="assets/desayunos.jpg" alt="Desayunos" />
+      <div class="legend">Desayunos</div>
+    </section>
+    
+    <section class="panel">
+      <div class="bg" style="background-image:url('assets/los_chucos.jpg')"></div>
+      <img class="fit" src="assets/los_chucos.jpg" alt="Los Chucos" />
+      <div class="legend">Los Chucos</div>
+    </section>
+    
+    <section class="panel">
+      <div class="bg" style="background-image:url('assets/tipicos.jpg')"></div>
+      <img class="fit" src="assets/tipicos.jpg" alt="Típicos" />
+      <div class="legend">Típicos</div>
+    </section>
+    
+    <section class="panel">
+      <div class="bg" style="background-image:url('assets/bueno_rico_barato.jpg')"></div>
+      <img class="fit" src="assets/bueno_rico_barato.jpg" alt="Bueno, Rico y Barato" />
+      <div class="legend">Bueno, Rico y Barato</div>
+    </section>
+    
+    <section class="panel">
+      <div class="bg" style="background-image:url('assets/chanchi_pincho.jpg')"></div>
+      <img class="fit" src="assets/chanchi_pincho.jpg" alt="Promoción Chanchi-Pincho" />
+      <div class="legend">Promoción Chanchi-Pincho</div>
+    </section>
+    
+</main>
+
+<div class="qr-fab">
+  <img src="assets/qr_catalogo.png" alt="QR del catálogo" />
+  <small>Escanéame</small>
+</div>
+
+<footer>© 2025 Coco Baleadas CA5 • Imágenes con fines ilustrativos • Catálogo interactivo.</footer>
+
+<!-- Nota: El QR apunta a https://josepu8744.github.io/catalogo-coco-ca5/. Cambia esa URL al publicar. -->
+</body>
+</html>
